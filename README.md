@@ -1,6 +1,6 @@
 # 🧠 Certification Portfolio
 
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge) ![Learning Focus](https://img.shields.io/badge/Focus-Continuous%20Learning-blue?style=for-the-badge) ![Platform](https://img.shields.io/badge/Platform-Credly-orange?style=for-the-badge) ![Last Updated|205](https://img.shields.io/badge/Updated-July%202026-lightgrey?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge) ![Learning Focus](https://img.shields.io/badge/Focus-Continuous%20Learning-blue?style=for-the-badge) ![Platform](https://img.shields.io/badge/Platform-Credly-orange?style=for-the-badge) ![Last Updated|205](https://img.shields.io/badge/Updated-December%202026-lightgrey?style=for-the-badge)
 
 ---
 
@@ -25,7 +25,7 @@ The purpose of this portfolio is to:
 | Category        | Count | Status                                                                               |
 | --------------- | ----- | ------------------------------------------------------------------------------------ |
 | **Completed**   | 5     | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=flat-square)  |
-| **In Progress** | 0     | ![In Progress](https://img.shields.io/badge/-In%20Progress-yellow?style=flat-square) |
+| **In Progress** | 1     | ![In Progress](https://img.shields.io/badge/-In%20Progress-yellow?style=flat-square) |
 | **On Hold**     | 1     | ![In Progress](https://img.shields.io/badge/-on%20hold-orange?style=flat-square)     |
 | **Planned**     | 2     | ![Planned](https://img.shields.io/badge/-Planned-lightgrey?style=flat-square)        |
 
@@ -47,16 +47,17 @@ View my verified certifications on [**Credly**](https://www.credly.com/users/yor
 
 ## 📚 Learning Tracks
 
-| Certification                                               | Status                                                                                | Folder                                                                            |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| **Workato Customer Onboarding 3.0 (OCP) - Project Manager** | ![Planned](https://img.shields.io/badge/-Planned-lightgray?style=for-the-badge)       |                                                                                   |
-| **Workato Customer Onboarding 3.0 (OCP) - Technical**       | ![Planned](https://img.shields.io/badge/-Planned-lightgray?style=for-the-badge)       |                                                                                   |
-| **Workato Technical Architect**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge) | [`/workato-technical-architect`](./workato-technical-architect/00.%20OVERVIEW.md) |
-| **Workato Technical Developer**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge) | [`/workato-technical-developer`](./workato-technical-developer/00.%20OVERVIEW.md) |
-| **Workato Foundations Level 2**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge) | [`/workato-foundations-level-2`](./workato-foundations-level-2/00.%20OVERVIEW.md) |
-| **Workato Foundations Level 1**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge) | [`/workato-foundations-level-1`](./workato-foundations-level-1/00.%20OVERVIEW.md) |
-| **Kong Gateway Certified Associate**                        | ![On Hold](https://img.shields.io/badge/-on%20hold-orange?style=for-the-badge)        | [`/kong-gateway-certified-associate`](./kong-gateway-certified-associate)         |
-| **AWS Certified Cloud Practitioner**                        | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge) | *Not included in repo*                                                            |
+| Certification                                               | Status                                                                                 | Folder                                                                                        |
+| ----------------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Workato Customer Onboarding 3.0 (OCP) - Project Manager** | ![Planned](https://img.shields.io/badge/-Planned-lightgray?style=for-the-badge)        |                                                                                               |
+| **Workato Customer Onboarding 3.0 (OCP) - Technical**       | ![Planned](https://img.shields.io/badge/-Planned-lightgray?style=for-the-badge)        |                                                                                               |
+| **Google Professional Agentic Architect**                   | ![In Progress](https://img.shields.io/badge/-in%20Progress-yellow?style=for-the-badge) | [`/google-professional-agentic-architect`](./google-professional-agentic-architect/README.md) |
+| **Workato Technical Architect**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge)  | [`/workato-technical-architect`](./workato-technical-architect/00.%20OVERVIEW.md)             |
+| **Workato Technical Developer**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge)  | [`/workato-technical-developer`](./workato-technical-developer/00.%20OVERVIEW.md)             |
+| **Workato Foundations Level 2**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge)  | [`/workato-foundations-level-2`](./workato-foundations-level-2/00.%20OVERVIEW.md)             |
+| **Workato Foundations Level 1**                             | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge)  | [`/workato-foundations-level-1`](./workato-foundations-level-1/00.%20OVERVIEW.md)             |
+| **Kong Gateway Certified Associate**                        | ![On Hold](https://img.shields.io/badge/-on%20hold-orange?style=for-the-badge)         | [`/kong-gateway-certified-associate`](./kong-gateway-certified-associate)                     |
+| **AWS Certified Cloud Practitioner**                        | ![Completed](https://img.shields.io/badge/-Completed-brightgreen?style=for-the-badge)  | *Not included in repo*                                                                        |
 
 ---
 ## ⚠️ Disclaimer  
