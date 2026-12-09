@@ -13,7 +13,8 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | 01 | [Understand Google Cloud Agents](01.%20Understand%20Google%20Cloud%20Agents/README.md) | 1.1 – 1.8 | ✅ Done |
 | 02 | [Agentic Strategy - Discover, Design, and Prototype](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/README.md) | 2.1 – 2.3 | ✅ Done |
 | 03 | [Optimize Agent Behavior](03.%20Optimize%20Agent%20Behavior/README.md) | 3.1 – 3.4 | ✅ Done |
-| 04 | [Agentic Engineering - Build and Ship](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/README.md) | — | 🚧 In progress |
+| 04 | [Agentic Engineering - Build and Ship](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/README.md) | 4.1 – 4.3 | ✅ Done |
+| 05 | [Accelerate Agent Development with Antigravity and Agents CLI](05.%20Accelerate%20Agent%20Development%20with%20Antigravity%20and%20Agents%20CLI/README.md) | — | 🚧 In progress |
 
 ---
 
@@ -43,6 +44,12 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 
 ### 🏗️🚀 **04. Agentic Engineering - Build and Ship**
 
+1. [Explore agent fundamentals](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/4.1.%20Explore%20agent%20fundamentals.md)
+2. [Navigate the agentic lifecycle](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/4.2.%20Navigate%20the%20agentic%20lifecycle.md)
+3. [Supervise agent development](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/4.3.%20Supervise%20agent%20development.md)
+
+### ⚡🛠️ **05. Accelerate Agent Development with Antigravity and Agents CLI**
+
 > 🚧 Notes for this chapter are being written.
 
 ---
@@ -61,6 +68,8 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | **AI Value Engine (AIVE)** | Google's value engineering tool that calculates the ROI of each agent idea. |
 | **Google AI Studio** | No-code springboard to prototype a functional agent in minutes. |
 | **Universal Commerce Protocol (UCP)** | Open standard that lets commerce agents communicate and act across systems. |
+| **Agents CLI** | Terminal tool (with bundled agent skills) that drives the six-step agent lifecycle: create, playground, eval, deploy. |
+| **Antigravity** | AI-powered development environment where an autonomous coding agent builds, tests, and self-corrects code. |
 
 ---
 
@@ -86,7 +95,12 @@ google-professional-agentic-architect/
 │   ├── 3.2. Structured Output.md
 │   ├── 3.3. Choosing and configuring models.md
 │   └── 3.4. Planning for complex tasks.md
-└── 04. Agentic Engineering - Build and Ship/
+├── 04. Agentic Engineering - Build and Ship/
+│   ├── README.md                                ← chapter overview
+│   ├── 4.1. Explore agent fundamentals.md
+│   ├── 4.2. Navigate the agentic lifecycle.md
+│   └── 4.3. Supervise agent development.md
+└── 05. Accelerate Agent Development with Antigravity and Agents CLI/
 ```
 
 Images, when a lesson has them, live in an `assets/` folder inside the chapter folder and are referenced as `./assets/<file>.png`.
