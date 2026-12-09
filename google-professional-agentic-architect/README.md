@@ -12,6 +12,8 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 |---|---------|---------|--------|
 | 01 | [Understand Google Cloud Agents](01.%20Understand%20Google%20Cloud%20Agents/README.md) | 1.1 – 1.8 | ✅ Done |
 | 02 | [Agentic Strategy - Discover, Design, and Prototype](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/README.md) | 2.1 – 2.3 | ✅ Done |
+| 03 | [Optimize Agent Behavior](03.%20Optimize%20Agent%20Behavior/README.md) | 3.1 – 3.4 | ✅ Done |
+| 04 | [Agentic Engineering - Build and Ship](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/README.md) | — | 🚧 In progress |
 
 ---
 
@@ -31,6 +33,17 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 1. [Discover - the Agentic AI transformation framework](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.1.%20Discover%20-%20the%20Agentic%20AI%20transformation%20framework.md)
 2. [Design - Value engineering and prioritization](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.2.%20Design%20-%20Value%20engineering%20and%20prioritization.md)
 3. [Prototype - Rapid validation with Google AI tools](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.3.%20Prototype%20-%20Rapid%20validation%20with%20Google%20AI%20tools.md)
+
+### 🎛️🤖 **03. Optimize Agent Behavior**
+
+1. [Advanced instruction writing](03.%20Optimize%20Agent%20Behavior/3.1.%20Advanced%20instruction%20writing.md)
+2. [Structured Output](03.%20Optimize%20Agent%20Behavior/3.2.%20Structured%20Output.md)
+3. [Choosing and configuring models](03.%20Optimize%20Agent%20Behavior/3.3.%20Choosing%20and%20configuring%20models.md)
+4. [Planning for complex tasks](03.%20Optimize%20Agent%20Behavior/3.4.%20Planning%20for%20complex%20tasks.md)
+
+### 🏗️🚀 **04. Agentic Engineering - Build and Ship**
+
+> 🚧 Notes for this chapter are being written.
 
 ---
 
@@ -62,11 +75,18 @@ google-professional-agentic-architect/
 │   ├── 1.2. Introduction to Agents on Google Cloud.md
 │   ├── …
 │   └── 1.8. Security, Access Control, and Deployment.md
-└── 02. Agentic Strategy - Discover, Design, and Prototype/
-    ├── README.md                                ← chapter overview
-    ├── 2.1. Discover - the Agentic AI transformation framework.md
-    ├── 2.2. Design - Value engineering and prioritization.md
-    └── 2.3. Prototype - Rapid validation with Google AI tools.md
+├── 02. Agentic Strategy - Discover, Design, and Prototype/
+│   ├── README.md                                ← chapter overview
+│   ├── 2.1. Discover - the Agentic AI transformation framework.md
+│   ├── 2.2. Design - Value engineering and prioritization.md
+│   └── 2.3. Prototype - Rapid validation with Google AI tools.md
+├── 03. Optimize Agent Behavior/
+│   ├── README.md                                ← chapter overview
+│   ├── 3.1. Advanced instruction writing.md
+│   ├── 3.2. Structured Output.md
+│   ├── 3.3. Choosing and configuring models.md
+│   └── 3.4. Planning for complex tasks.md
+└── 04. Agentic Engineering - Build and Ship/
 ```
 
 Images, when a lesson has them, live in an `assets/` folder inside the chapter folder and are referenced as `./assets/<file>.png`.
