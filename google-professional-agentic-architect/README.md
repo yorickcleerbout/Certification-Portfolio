@@ -11,7 +11,7 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | # | Chapter | Lessons | Status |
 |---|---------|---------|--------|
 | 01 | [Understand Google Cloud Agents](01.%20Understand%20Google%20Cloud%20Agents/README.md) | 1.1 – 1.8 | ✅ Done |
-| 02 | [Agentic Strategy - Discover, Design, and Prototype](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/README.md) | — | 🚧 In progress |
+| 02 | [Agentic Strategy - Discover, Design, and Prototype](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/README.md) | 2.1 – 2.3 | ✅ Done |
 
 ---
 
@@ -28,7 +28,9 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 
 ### 🧭📐 **02. Agentic Strategy - Discover, Design, and Prototype**
 
-> 🚧 Notes for this chapter are being written.
+1. [Discover - the Agentic AI transformation framework](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.1.%20Discover%20-%20the%20Agentic%20AI%20transformation%20framework.md)
+2. [Design - Value engineering and prioritization](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.2.%20Design%20-%20Value%20engineering%20and%20prioritization.md)
+3. [Prototype - Rapid validation with Google AI tools](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/2.3.%20Prototype%20-%20Rapid%20validation%20with%20Google%20AI%20tools.md)
 
 ---
 
@@ -43,6 +45,9 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | **ADK** | Open-source, code-first framework for multi-agent systems (Python, Go, Java). |
 | **Agent runtime** | Fully managed runtime for agents: scaling, sessions, memory, tracing. |
 | **Model Armor** | Screens prompts and responses for injection, jailbreaks, sensitive data, and unsafe content. |
+| **AI Value Engine (AIVE)** | Google's value engineering tool that calculates the ROI of each agent idea. |
+| **Google AI Studio** | No-code springboard to prototype a functional agent in minutes. |
+| **Universal Commerce Protocol (UCP)** | Open standard that lets commerce agents communicate and act across systems. |
 
 ---
 
@@ -58,6 +63,10 @@ google-professional-agentic-architect/
 │   ├── …
 │   └── 1.8. Security, Access Control, and Deployment.md
 └── 02. Agentic Strategy - Discover, Design, and Prototype/
+    ├── README.md                                ← chapter overview
+    ├── 2.1. Discover - the Agentic AI transformation framework.md
+    ├── 2.2. Design - Value engineering and prioritization.md
+    └── 2.3. Prototype - Rapid validation with Google AI tools.md
 ```
 
 Images, when a lesson has them, live in an `assets/` folder inside the chapter folder and are referenced as `./assets/<file>.png`.
