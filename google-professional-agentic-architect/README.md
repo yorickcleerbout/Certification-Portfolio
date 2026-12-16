@@ -14,7 +14,8 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | 02 | [Agentic Strategy - Discover, Design, and Prototype](02.%20Agentic%20Strategy%20-%20Discover,%20Design,%20and%20Prototype/README.md) | 2.1 – 2.3 | ✅ Done |
 | 03 | [Optimize Agent Behavior](03.%20Optimize%20Agent%20Behavior/README.md) | 3.1 – 3.4 | ✅ Done |
 | 04 | [Agentic Engineering - Build and Ship](04.%20Agentic%20Engineering%20-%20Build%20and%20Ship/README.md) | 4.1 – 4.3 | ✅ Done |
-| 05 | [Accelerate Agent Development with Antigravity and Agents CLI](05.%20Accelerate%20Agent%20Development%20with%20Antigravity%20and%20Agents%20CLI/README.md) | — | 🚧 In progress |
+| 05 | [Accelerate Agent Development with Antigravity and Agents CLI](05.%20Accelerate%20Agent%20Development%20with%20Antigravity%20and%20Agents%20CLI/README.md) | 5.1 | ✅ Done |
+| 06 | [Build Agent Skills with Google](06.%20Build%20Agent%20Skills%20with%20Google/README.md) | — | 🚧 In progress |
 
 ---
 
@@ -50,6 +51,10 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 
 ### ⚡🛠️ **05. Accelerate Agent Development with Antigravity and Agents CLI**
 
+1. [Antigravity and agents-cli in the ADK development workflow](05.%20Accelerate%20Agent%20Development%20with%20Antigravity%20and%20Agents%20CLI/5.1.%20Antigravity%20and%20agents-cli%20in%20the%20ADK%20development%20workflow.md)
+
+### 🧩📚 **06. Build Agent Skills with Google**
+
 > 🚧 Notes for this chapter are being written.
 
 ---
@@ -70,6 +75,7 @@ Each chapter is a folder with numbered lessons, active-recall blocks, and the co
 | **Universal Commerce Protocol (UCP)** | Open standard that lets commerce agents communicate and act across systems. |
 | **Agents CLI** | Terminal tool (with bundled agent skills) that drives the six-step agent lifecycle: create, playground, eval, deploy. |
 | **Antigravity** | AI-powered development environment where an autonomous coding agent builds, tests, and self-corrects code. |
+| **agentskills.io skills** | Open skill-file format (`SKILL.md`) that agents-cli installs into `~/.agents/skills/` for Antigravity and 40+ other coding agents. |
 
 ---
 
@@ -100,7 +106,12 @@ google-professional-agentic-architect/
 │   ├── 4.1. Explore agent fundamentals.md
 │   ├── 4.2. Navigate the agentic lifecycle.md
 │   └── 4.3. Supervise agent development.md
-└── 05. Accelerate Agent Development with Antigravity and Agents CLI/
+├── 05. Accelerate Agent Development with Antigravity and Agents CLI/
+│   ├── README.md                                ← chapter overview
+│   ├── 5.1. Antigravity and agents-cli in the ADK development workflow.md
+│   └── assets/
+│       └── adk-toolchain.svg
+└── 06. Build Agent Skills with Google/
 ```
 
 Images, when a lesson has them, live in an `assets/` folder inside the chapter folder and are referenced as `./assets/<file>.png`.
